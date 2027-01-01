@@ -43,7 +43,7 @@ build-backend = "uv_build"
 [dependency-groups]
 dev = [
     "bump-my-version>=1.8.1",
-    "mypy>=2.4.1",
+    "mypy>=2.5.0",
     "pytest>=9.2.0",
     "pytest-cov>=7.0.0",
     "ruff>=0.17.5",
