@@ -22,7 +22,7 @@ classifiers = [
 ]
 dependencies = [
     "faster-whisper>=1.2.1",
-    "numpy>=2.0",
+    "numpy>=2.6.0",
     "python-xlib>=0.33",
     "sounddevice>=0.5.1",
 ]
